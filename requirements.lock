@@ -1,0 +1,62 @@
+# ICU 多药联合时序工作台 · 锁文件
+# 由 pip freeze 首次构建时生成（pip freeze > requirements.lock）
+# 用法：pip install -r requirements.lock
+# 配套主清单：requirements.txt（宽松版本，CI 默认装）
+# 凭据（DB / OAuth / FHIR）一律从环境变量读，不入仓
+
+# ---- 主清单直装（与 requirements.txt 对齐）----
+aiohttp==3.14.1
+fastapi==0.139.2
+uvicorn[standard]==0.51.0
+httpx==0.28.1
+hl7apy==1.3.5
+psycopg2-binary==2.9.10
+polars==2.0.0
+python-jose[cryptography]==3.5.0
+cryptography==49.0.0
+jsonschema==4.26.0
+pytest==9.1.1
+pytest-asyncio==1.4.0
+
+# ---- 直接传递依赖（按主清单装上时自动落，但本锁固定以保证可复现）----
+# HTTP/async runtime
+anyio==4.14.1
+yarl==1.22.0
+multidict==6.7.0
+frozenlist==1.8.0
+aiosignal==1.4.0
+propcache==0.4.1
+
+# FastAPI / Starlette / Pydantic
+starlette==1.3.1
+pydantic==2.13.4
+pydantic-core==2.41.1
+annotated-types==0.7.0
+typing-extensions==4.16.0
+
+# Uvicorn stack
+h11==0.16.0
+click==8.4.2
+watchfiles==1.1.1
+websockets==16.0
+python-dotenv==1.2.1
+
+# HTTPX
+httpcore==1.0.9
+
+# OAuth / JOSE 生态（python-jose 依赖）
+ecdsa==0.19.2
+pyasn1==0.6.4
+rsa==4.9.1
+
+# HL7 工具（hl7apy 在测试期被 import）
+# （hl7apy 1.3.x 内部仅用 stdlib + dateutil，无额外传递）
+
+# JSOSchema
+rpds-py==0.30.0
+referencing==0.36.2
+
+# pytest / pytest-asyncio
+iniconfig==2.3.0
+pluggy==1.6.0
+packaging==26.0

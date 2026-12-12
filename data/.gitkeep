@@ -1,0 +1,2 @@
+# SQLite 持久化目录占位 —— 运行期生成 icu_polypharmacy.db。
+# 本目录保留以便生产部署，发布前清理会删除 .db 但保留 .gitkeep。

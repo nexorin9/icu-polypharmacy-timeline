@@ -1,0 +1,27 @@
+# ICU 多药联合时序工作台 · 主依赖清单（宽松版本）
+# 锁定版本见 requirements.lock（pip freeze 产出）
+# Python >= 3.11
+
+# ---- HTTP & async runtime ----
+aiohttp>=3.9,<4
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+httpx>=0.27,<1
+
+# ---- HL7 v2 parsing ----
+hl7apy>=1.3,<2
+
+# ---- JDBC / DB drivers ----
+psycopg2-binary>=2.9,<3
+
+# ---- Dataframe / in-memory analytics ----
+polars>=0.20,<1
+
+# ---- Security / OAuth / validation ----
+python-jose[cryptography]>=3.3,<4
+cryptography>=42,<43
+jsonschema>=4.21,<5
+
+# ---- Test ----
+pytest>=8.0,<9
+pytest-asyncio>=0.23,<1

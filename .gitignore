@@ -1,0 +1,66 @@
+# ---- Secrets & credentials ----
+.env
+*.env
+*.pem
+*.key
+
+# ---- Python runtime ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Test / lint caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage/
+.tox/
+.cache/
+
+# ---- Runtime data & logs ----
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ---- Build artifacts ----
+build/
+dist/
+target/
+out/
+*.egg-info/
+
+# ---- Frontend / Node ----
+node_modules/
+.next/
+.nuxt/
+.parcel-cache/
+.eslintcache
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---- Round metadata (must not enter the published repo) ----
+score.json
+discoveries.md
